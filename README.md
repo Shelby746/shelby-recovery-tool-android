@@ -4,14 +4,12 @@
 
 ![Shelby Recovery Tool](app-screens.png)
 
-**Version:** 2.0 (Trial / Testing Build)
+**Version:** 2.0
 **Platform:** Android (APK)
 
 </div>
 
 MediaTek device management and flashing tool that runs directly on an Android device via USB OTG — no PC required. Control a target device's Fastboot/ADB state, flash firmware, manage root, and flash GSIs straight from your phone.
-
-> ⚠️ **This is a trial/testing build.** Not stable, not final. Expect bugs — if you're a developer, pull it, test it, and help fix what breaks.
 
 ## 🆕 Features
 - 🔧 **Fastboot Devices** — detect devices and read GETVAR info
@@ -40,7 +38,7 @@ MediaTek device management and flashing tool that runs directly on an Android de
 | `READ_EXTERNAL_STORAGE` / `WRITE_EXTERNAL_STORAGE` | Legacy storage access on older Android versions |
 
 ## Reporting Bugs
-This is an early test build — if something breaks:
+If something breaks:
 - Open an [Issue](../../issues) with your phone model, Android version, the tool section you were using, and a logcat snippet if you have one
 - Note the target device's chipset and the operation attempted (flash, root, GSI, etc.)
 
