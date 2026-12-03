@@ -1,29 +1,33 @@
-## Shelby Recovery Tool (Android) — v2.0 — Trial Build
+# Shelby Recovery Tool (Android) — v2.0
 
-🚀 New features added! The menu has been upgraded with powerful new device management and flashing options.
+Trial build. The menu adds device management and flashing tools to the on-device
+workflow.
 
-### 🆕 Newly Added Tools
-- 🔧 **Fastboot Devices** — detect devices and read GETVAR information
-- 📱 **ADB Tool** — getprop, shell, push & reboot
-- 📦 **Firmware Flasher** — flash stock ROM images through Fastboot
-- 🔓 **Shelby Root & Unroot** — root and restore boot images
-- ⚡ **Shelby GSI Flash** — normal & empty partition methods
-- 🔄 **Power** — reboot and power off device options
+## New in 2.0
 
-More tools. More control. Better workflow. Shelby Recovery Tool is continuously evolving.
+- **Fastboot Devices** — detect devices and read `getvar` information.
+- **ADB Tool** — `getprop`, shell commands, file push and reboot targets.
+- **Firmware Flasher** — flash stock ROM images through Fastboot.
+- **Shelby Root & Unroot** — root and restore boot images.
+- **Shelby GSI Flash** — standard and empty-partition methods.
+- **Partition Manager** — browse, back up, flash and erase partitions.
+- **Power** — reboot and power off the device.
 
-### ⚠️ Status
-Trial & testing build — **not stable, not final**. If you're a developer, pull it, test it, and help fix what breaks.
+## Status
 
-### Requirements
-- Android device with USB OTG (host mode) support
-- Storage permission granted on first launch
-- USB-OTG cable/adapter to connect your target device
+Trial and testing build. Not stable, not final. Pull it, test it, and report what
+breaks.
 
-### Developers
-Developed with passion by the **Shelby Team**.
+## Requirements
 
----
-**Download:** `Shelby_Recovery_Tool_v2_0.apk` below.
+- Android device with USB OTG (host mode) support.
+- Storage permission granted on first launch.
+- USB OTG cable or adapter for the target device.
 
-#ShelbyRecoveryTool #AndroidTools #Fastboot #ADB #MediaTek #AndroidDevelopment
+## Download
+
+`Shelby_Recovery_Tool_v2.0.apk` is published on the
+[v2.0 release](https://github.com/Shelby746/shelby-recovery-tool-android/releases/tag/v2.0)
+page.
+
+Developed by the Shelby Team.
