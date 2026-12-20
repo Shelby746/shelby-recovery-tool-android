@@ -1,6 +1,10 @@
-<p align="center">
-  <img src="app-screens.png" alt="Shelby Recovery Tool v2.0: storage access, device session, menu and settings" width="720" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,100:6C5CE7&height=210&section=header&text=SHELBY%20RECOVERY%20TOOL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%207.0%2B%20%E2%80%A2%20MediaTek%20Servicing%20over%20USB%20OTG&descAlignY=58&descSize=17" width="100%" alt="SHELBY RECOVERY TOOL — Android 7.0+ • MediaTek Servicing over USB OTG" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=0A84FF&center=true&vCenter=true&width=680&lines=MediaTek%20servicing%20from%20an%20Android%20phone;Fastboot%20%E2%80%A2%20ADB%20%E2%80%A2%20GSI%20%E2%80%A2%20Root;USB%20OTG%20host%20mode;No%20PC%20%E2%80%A2%20No%20root%20on%20the%20host%20phone" alt="Typing animation" />
+</div>
 
 <h1 align="center">Shelby Recovery Tool — Android</h1>
 
@@ -10,10 +14,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Android%207.0%2B-3DDC84?style=flat-square" alt="Android 7.0+" />
-  <img src="https://img.shields.io/badge/transport-USB%20OTG-555?style=flat-square" alt="USB OTG" />
-  <img src="https://img.shields.io/badge/version-2.0%20trial-0A84FF?style=flat-square" alt="Version 2.0 trial" />
-  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
+  <img src="https://img.shields.io/badge/Android%207.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
+  <img src="https://img.shields.io/badge/USB%20OTG-555555?style=for-the-badge&logo=usb&logoColor=white" alt="USB OTG" />
+  <img src="https://img.shields.io/badge/Version%202.0%20trial-F59E0B?style=for-the-badge&logo=statuspage&logoColor=white" alt="Version 2.0 trial" />
+  <img src="https://img.shields.io/badge/MediaTek-EC1C24?style=for-the-badge&logo=mediatek&logoColor=white" alt="MediaTek" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT license" /></a>
+</p>
+
+<p align="center">
+  <img src="app-screens.png" alt="Shelby Recovery Tool v2.0: storage access, device session, menu and settings" width="720" />
 </p>
 
 <p align="center">
